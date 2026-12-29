@@ -769,7 +769,7 @@ dash.draw('tasks', (tb) => {
     return;
   }
   const want = 'Yes';
-  const SIG_TASK_OWNERS = [...new Set(r.data.map((x) => x.owner))];
+  const SIG_TASK_OWNERS = ['Mindi Pratus', 'Tamsyn'];
   const today = new Date().toISOString().slice(0, 10);
   const S = window.SIG;
   /* completed tasks stay visible for one week after they were checked off, then drop off; open tasks always stay */
